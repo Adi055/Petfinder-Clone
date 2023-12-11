@@ -51,7 +51,7 @@ This is a collaborative project built within 5 days by a team of 4 members
 -->  Shubham Singh  --> Landing Page, helping in the backend and also making corrections in the pet page.
 
 
--->  Aditya  --> Backend.
+-->  Aditya  --> Backend, fixed login, and signup issues, created logout functionality in the front-end.
 
 
 
